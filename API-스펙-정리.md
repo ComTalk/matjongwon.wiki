@@ -34,12 +34,12 @@ GET /v1/place
 
 ## Sample
 ### Request
-```http request
+```
 curl -X GET "https://localhost:3000/v1/place?query=강남구&page=1&size=10"
 ```
 
 ### Response
-```json
+```
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=UTF-8
 {
@@ -52,7 +52,7 @@ Content-Type: application/json;charset=UTF-8
     {
       "name": "크레미엘",
       "category": ["제과", "제빵"],
-      "description": "단숨에 양재동 주민들의 마음을 사로잡은 파티시에 부부의 빵집".
+      "description": "단숨에 양재동 주민들의 마음을 사로잡은 파티시에 부부의 빵집"
       ...
     },
     ...
