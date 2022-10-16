@@ -39,7 +39,7 @@ curl -X GET "https://localhost:3000/v1/place?query=강남구&page=1&size=10"
 ```
 
 ### Response
-```http request
+```json
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=UTF-8
 {
