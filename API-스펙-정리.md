@@ -1,4 +1,4 @@
-# 맛집 목록 조회
+# 1. 맛집 목록 조회
 ## 기본 정보
 ```http request
 GET /v1/place
