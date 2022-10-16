@@ -7,5 +7,7 @@ GET /v1/place
 
 ## Request
 ### parameter
+
 |Name|Type|Description|Required|
+|---|---|---|---|
 |query|String|검색 질의어|X|
