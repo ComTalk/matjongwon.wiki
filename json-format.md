@@ -21,7 +21,7 @@
 
 크롤링은 파이썬 Selenium 라이브러리를 이용하였으며, 코드는 [여기](https://github.com/ComTalk/matjongwon/tree/scrapers/scrapers)서 확인가능하다.
 
-최종 크롤링 데이터(네이버, 다음카카오, 구글)은 [final_contents.json](https://raw.githubusercontent.com/ComTalk/matjongwon/scrapers/scrapers/data/final_contents.json) 에서 확인 가능하다.
+최종 크롤링 데이터(네이버, 다음카카오, 구글)은 [final_contents.json](https://github.com/ComTalk/matjongwon/blob/scrapers/scrapers/data/final_contents.json) 에서 확인 가능하다.
 
 총 데이터는 35개이며, 예시는 다음과 같다.
 
