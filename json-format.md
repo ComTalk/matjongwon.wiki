@@ -19,8 +19,7 @@
 1 - 10 까지는 네이버에서 크롤링 했음. 없는 데이터는 '' 이나 [] 으로 대체.
 11 은 구글맵을 통해서 위도야 경도를 구함.
 
-
-
+크롤링은 파이썬 Selenium 라이브러리를 이용하였으며, 코드는 [여기](https://github.com/ComTalk/matjongwon/tree/scrapers/scrapers)서 확인가능하다.
 
 
 
